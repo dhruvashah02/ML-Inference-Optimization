@@ -1,0 +1,22 @@
+{
+    "execution_provider": "CPUExecutionProvider",
+    "evaluation_dataset": "Caltech101",
+    "random_seed": 123,
+    "benchmark_images_loaded": 200,
+    "timed_runs_per_model": 100,
+    "warmup_runs": 10,
+    "fp32_model_size_mb": 13.3441,
+    "int8_model_size_mb": 3.7247,
+    "model_size_reduction_percent": 72.09,
+    "fp32_median_latency_ms": 12.2529,
+    "int8_median_latency_ms": 9.9971,
+    "median_latency_speedup": 1.226,
+    "quality_metrics": {
+        "mae": 0.36121921853588895,
+        "rmse": 0.5062373710724025,
+        "maximum_absolute_error": 5.523190498352051,
+        "top1_prediction_agreement_percent": 50.0
+    },
+    "quality_metric_note": "MAE, RMSE and maximum absolute error compare raw FP32 and INT8 outputs. Prediction agreement is not ground-truth classification accuracy.",
+    "onnxruntime_version": "1.32.0"
+}

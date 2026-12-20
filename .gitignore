@@ -1,0 +1,27 @@
+
+# Python environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Dataset
+data/
+
+# Ignore all ONNX models by default
+models/*.onnx
+
+# Include final benchmark models
+!models/mobilenetv2_fp32.onnx
+!models/mobilenetv2_int8.onnx
+
+# Temporary files
+*.log
+*.tmp
